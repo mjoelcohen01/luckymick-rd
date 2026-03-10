@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>LuckyMick RD</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+<h1>LuckyMick RD</h1>
+<p>Motor Inteligente de Análisis de Loterías</p>
+</header>
+
+<section class="dashboard">
+<div class="control">
+<label>Lotería</label>
+
+<select id="lottery">
+<option>Lotería Nacional</option>
+<option>Leidsa</option>
+<option>Loteka</option>
+<option>La Primera</option>
+<option>Anguilla</option>
+<option>New York Pick 3</option>
+<option>New York Pick 4</option>
+</select>
+
+<button onclick="generateNumbers()">Generar números LuckyMick</button>
+</div>
+</section>
+
+<section class="dice-area">
+<div class="dice" id="dice1">0</div>
+<div class="dice" id="dice2">0</div>
+<div class="dice" id="dice3">0</div>
+</section>
+
+<section class="stats">
+<h2>Estadísticas</h2>
+<canvas id="chart"></canvas>
+</section>
+
+<footer>
+<p>LuckyMick RD © Plataforma Estadística de Lotería</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
